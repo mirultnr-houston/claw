@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What’s new in Harbor 12</title>
+<meta name="claude:search" content="A holiday-themed What’s New release page for Harbor, a made-up web browser. It shows new features, a community banner and a newsletter form in shades of navy blue, with labeled art placeholders.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--deep:#003366;--accent:#1f66ad;--light:#cce5ff;--bg:#fff;--ink:#001a33;--soft:#e0efff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#001326;--ink:#e6f2ff;--soft:#002a54;--accent:#80bfff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#001326;--ink:#e6f2ff;--soft:#002a54;--accent:#80bfff;color-scheme:dark}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,h3{font-stretch:78%;line-height:1.08;margin:0 0 .6em;font-weight:750}
+h1{font-size:clamp(2.2rem,5vw,3.4rem)}h2{font-size:clamp(1.7rem,3.5vw,2.3rem)}h3{font-size:1.4rem}
+a{color:inherit}
+:focus-visible{outline:3px solid #4d9be6;outline-offset:3px}
+.wrap{max-width:980px;margin:auto;padding:0 24px}
+.dark{background:var(--deep);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 24px;flex-wrap:wrap}
+.menus{display:flex;gap:28px}
+details{position:relative}summary{cursor:pointer}
+details div{position:absolute;z-index:2;background:var(--deep);border:1px solid #cce5ff55;border-radius:12px;padding:12px 18px;display:grid;gap:8px;white-space:nowrap}
+.btn{display:inline-block;border:2px solid var(--accent);border-radius:99px;padding:8px 22px;text-decoration:none;font:600 1rem inherit;font-family:inherit;cursor:pointer;background:none;color:inherit}
+.fill{background:var(--light);border-color:var(--light);color:#003366}
+.dark .tag{color:#99ccff}.dark .btn:not(.fill){border-color:#99ccff}
+#menu{display:none}
+header{border-radius:0 0 72px 72px;padding-bottom:64px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-top:64px;padding-bottom:24px}
+.flip>.art{order:2}
+.art{background:var(--soft);color:var(--ink);border-radius:16px;aspect-ratio:16/10;display:grid;place-content:center;text-align:center;padding:16px}
+.tag{color:var(--accent);font-size:.85rem;margin:0 0 6px}
+.center{text-align:center;padding-top:72px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left;margin:32px 0}
+.cards .art{aspect-ratio:1;margin-bottom:16px}
+.banner{border-radius:72px;margin:56px 10px 0;padding-bottom:40px}
+form{max-width:360px;margin:auto;padding:56px 24px;display:grid;gap:12px}
+input,select{font:inherit;padding:10px 14px;border-radius:12px;border:0;width:100%;background:#f0f7ff;color:#001a33}
+footer{padding:24px 0 96px}
+.links{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;border-bottom:1px solid #cce5ff88;padding-bottom:20px}
+#app{position:fixed;right:12px;bottom:12px;padding-bottom:env(safe-area-inset-bottom,0px);background:#f0f7ff;color:#001a33;border-radius:20px;box-shadow:0 4px 20px #00336655}
+#app summary{padding:10px 18px}
+#app div{position:static;background:none;color:inherit;justify-items:center}
+.qr{width:120px;height:120px;border:2px dashed;display:grid;place-content:center;text-align:center}
+@media(max-width:720px){
+#menu{display:inline-block}.menus{display:none;width:100%;order:3;flex-direction:column}.menus.open{display:flex}.menus details div{position:static}
+.row,.cards{grid-template-columns:1fr}.flip>.art{order:0}
+header,.banner{border-radius:0 0 40px 40px}.banner{border-radius:40px}}
+</style>
+</head>
+<body>
+<header class="dark">
+<nav aria-label="Main">
+<strong style="font-size:1.4rem">⚓ Harbor</strong>
+<button class="btn" id="menu" aria-expanded="false">Menu</button>
+<div class="menus">
+<details name="m"><summary>Browser</summary><div><a href="#app">Mobile</a><a href="#new">What’s new</a></div></details>
+<details name="m"><summary>Features</summary><div><a href="#new">Side Peek</a><a href="#kit">Privacy and checkout</a></div></details>
+<details name="m"><summary>Resources</summary><div><a href="#news">Newsletter</a><a href="#foot">Support</a></div></details>
+</div>
+<a class="btn fill" href="#app">Get Harbor</a>
+</nav>
+<div class="wrap row">
+<div><p>What’s new in Harbor 12</p><h1>Less tab juggling, more holiday</h1><p>New features to help you finish the to-do list and get back to your people.</p></div>
+<div class="art">Mascot illustration:<br>an otter in a knitted scarf</div>
+</div>
+</header>
+<main>
+<section class="wrap row" id="new">
+<div class="art">Screenshot: a recipe in Side Peek</div>
+<div><p class="tag">Multitasking</p><h2>Keep the recipe in view with Side Peek</h2><p>Pin any tab in a small window that stays on top while you browse.</p><p>Check the gingerbread measurements while you order more flour.</p><p><strong>To try it: right-click a tab, then choose Open in Side Peek.</strong></p></div>
+</section>
+<section class="wrap row flip">
+<div class="art">Screenshot: read aloud on a phone</div>
+<div><p class="tag">Hands-free</p><h2>Listen while you wrap</h2><p>Harbor for mobile now reads pages aloud, even with your screen locked.</p><a class="btn" href="#app">Get the mobile app</a></div>
+</section>
+<section class="wrap row">
+<div class="art">Illustration: otter on a sled</div>
+<div><p class="tag">Speed</p><h2>Pages that start sooner</h2><p>Harbor now preconnects to links you’re about to open, so you spend less time waiting at checkout.</p></div>
+</section>
+<section class="wrap center" id="kit">
+<h2>The gift shopper’s kit</h2><p>Shop quickly and keep the surprises secret.</p>
+<div class="cards">
+<article><div class="art">Screenshot: autofill</div><p class="tag">Checkout</p><h3>Fill forms in one click</h3><p>Save your address once. Harbor fills it in for every delivery.</p></article>
+<article><div class="art">Illustration: padlock</div><p class="tag">Privacy</p><h3>Fewer trackers following you</h3><p>Harbor blocks more tracking scripts. Your gift search stays more private.</p></article>
+<article><div class="art">Screenshot: clear button</div><p class="tag">Control</p><h3>Clear history fast</h3><p>One button wipes recent history and cookies. Nobody peeks at the present list.</p></article>
+</div>
+<a class="btn" href="#foot">See full release notes</a>
+</section>
+<section class="dark banner">
+<div class="wrap row">
+<div class="art">Photo: neighbors at a winter table</div>
+<div><p class="tag">Harbor community</p><h2>Help shape what comes next</h2><p>Volunteers test, translate and improve Harbor. Come and join them this winter.</p><a class="btn fill" href="#news">Join the community</a></div>
+</div>
+</section>
+</main>
+<div class="dark">
+<form id="news" novalidate>
+<h2>Keep up with Harbor</h2>
+<label>Email address<input type="email" required placeholder="yourname@example.com"></label>
+<label>Country or region<select required><option value="">Choose one</option><option>Brunei</option><option>Malaysia</option><option>Singapore</option><option>United States</option><option>Other</option></select></label>
+<label>Language<select><option>English</option><option>Bahasa Melayu</option></select></label>
+<label><input type="checkbox" required style="width:auto"> Send me Harbor news. I can unsubscribe at any time.</label>
+<p id="msg" role="status"></p>
+<button class="btn fill">Sign up</button>
+</form>
+<footer class="wrap" id="foot">
+<p>Support · Privacy · Terms · Cookies (placeholders)</p>
+<div class="links"><span>Instagram</span><span>Facebook</span><span>YouTube</span><span>TikTok</span><span>Blog</span></div>
+<h2 style="margin-top:32px">Made for calmer browsing</h2>
+</footer>
+</div>
+<details id="app"><summary>Get Harbor on your phone</summary><div><span class="qr">QR code<br>goes here</span></div></details>
+<script>
+const b=document.getElementById('menu');
+b.onclick=()=>b.setAttribute('aria-expanded',document.querySelector('.menus').classList.toggle('open'));
+document.querySelector('a[href="#app"].fill').onclick=()=>document.getElementById('app').open=true;
+const f=document.getElementById('news');
+f.onsubmit=e=>{e.preventDefault();const [m,c,,k]=f.querySelectorAll('input,select'),s=document.getElementById('msg');
+s.textContent=!m.value||!m.checkValidity()?'Enter a valid email address.':!c.value?'Choose your country or region.':!k.checked?'Tick the box to get emails.':'This is a demo, so nothing was sent.'};
+</script>
+</body>
+</html>
